@@ -72,6 +72,12 @@ body{
   border-radius: 50%;
 }
 
+.tryhackmelogo{
+  width: 2.2em;
+  height: 2.2em;
+  border-radius: 50%;
+}
+
 a{
   text-decoration: none;
   color: #f8f9fa
