@@ -72,20 +72,6 @@ body{
   border-radius: 50%;
 }
 
-.Write-ups{
-  border : 1px solid #f8f9fa;
-  border-radius: 8px;
-  padding: 1em;
-  margin-bottom: 15px;
-}
-
-.EIL{
-  border : 1px solid #f8f9fa;
-  border-radius: 8px;
-  padding: 1em;
-  margin-bottom: 20px;
-}
-
 a{
   text-decoration: none;
   color: #f8f9fa
@@ -95,21 +81,12 @@ a:hover{
   transform: scale(1.05);
 }
 
-.MownOS{
-  border : 1px solid #f8f9fa;
-  border-radius: 8px;
-  padding: 1em;
-  margin-bottom: 20px;
-}
-
-.Microbit{
-  border : 1px solid #f8f9fa;
-  border-radius: 8px;
-  padding: 1em;
-  margin-bottom: 20px;
-}
-
-.Dotfiles{
+.MownOS,
+.Microbit,
+.Dotfiles,
+.Write-ups,
+.EIL
+{
   border : 1px solid #f8f9fa;
   border-radius: 8px;
   padding: 1em;
